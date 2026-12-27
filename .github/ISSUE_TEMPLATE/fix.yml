@@ -1,0 +1,25 @@
+name: Ошибка или устаревшие данные
+description: Мёртвая ссылка, старая цена, код не работает, непонятное место
+body:
+  - type: markdown
+    attributes:
+      value: Issue видят все. Не пиши личные данные, пароли и токены.
+  - type: input
+    id: place
+    attributes:
+      label: Где
+      description: Название раздела или ссылка
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Что не так
+      description: Если не работает код, вставь полный текст ошибки
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Как правильно
+      description: Если знаешь. Для цен и сроков добавь ссылку на официальный сайт

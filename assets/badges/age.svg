@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 152 26" width="152" height="26" role="img" aria-label="возраст: 9–15 лет" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<clipPath id="r"><rect width="152" height="26" rx="6"/></clipPath>
+<g clip-path="url(#r)">
+<rect x="0" y="0" width="74" height="26" rx="0" fill="#221657"/>
+<rect x="74" y="0" width="78" height="26" rx="0" fill="#FFBF1F"/>
+</g>
+<text x="37" y="17.5" font-size="13" fill="#F4F1FF" font-weight="500" text-anchor="middle">возраст</text>
+<text x="113" y="17.5" font-size="13" fill="#1B1140" font-weight="700" text-anchor="middle">9–15 лет</text>
+</svg>

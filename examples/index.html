@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Моя первая страница</title>
+  <style>
+    #my-button {
+      background-color: royalblue;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 24px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>Привет, мир!</h1>
+  <button id="my-button">Нажми меня</button>
+
+  <script>
+    const button = document.querySelector('#my-button');
+    button.addEventListener('click', () => {
+      alert('Привет!');
+    });
+  </script>
+</body>
+</html>

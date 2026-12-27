@@ -1,0 +1,10 @@
+# Виртуальное окружение и библиотеки
+.venv/
+node_modules/
+package-lock.json
+__pycache__/
+
+# Секреты: пароли и токены
+.env
+
+.DS_Store
