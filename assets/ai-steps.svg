@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 416" width="800" height="416" role="img" aria-label="Что можно поручить ИИ на каждом шаге" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="800" height="416" rx="24" fill="#221657"/>
+<text x="28" y="44" font-size="25" fill="#F4F1FF" font-weight="800" text-anchor="start">Что можно поручить ИИ</text>
+<text x="28" y="70" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">Каждый шаг добавляет новое к предыдущему</text>
+<rect x="28" y="92" width="744" height="52" rx="12" fill="#2E2070"/>
+<rect x="28" y="92" width="196" height="52" rx="12" fill="#A6C947"/>
+<rect x="206" y="92" width="18" height="52" rx="0" fill="#A6C947"/>
+<text x="42" y="126" font-size="22" fill="#1B1140" font-weight="800" text-anchor="start">0–1</text>
+<text x="92" y="125" font-size="17" fill="#1B1140" font-weight="700" text-anchor="start">Scratch</text>
+<text x="244" y="125" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">не нужен</text>
+<text x="436" y="125" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">если интересно — вместе со взрослым</text>
+<rect x="28" y="154" width="744" height="52" rx="12" fill="#2E2070"/>
+<rect x="28" y="154" width="196" height="52" rx="12" fill="#4CC36B"/>
+<rect x="206" y="154" width="18" height="52" rx="0" fill="#4CC36B"/>
+<text x="42" y="188" font-size="22" fill="#1B1140" font-weight="800" text-anchor="start">2</text>
+<text x="92" y="187" font-size="17" fill="#1B1140" font-weight="700" text-anchor="start">Первый язык</text>
+<text x="244" y="187" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">объясняет</text>
+<text x="436" y="187" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">ошибку или тему; код пишешь сам</text>
+<rect x="28" y="216" width="744" height="52" rx="12" fill="#2E2070"/>
+<rect x="28" y="216" width="196" height="52" rx="12" fill="#45B0B0"/>
+<rect x="206" y="216" width="18" height="52" rx="0" fill="#45B0B0"/>
+<text x="42" y="250" font-size="22" fill="#1B1140" font-weight="800" text-anchor="start">3</text>
+<text x="92" y="249" font-size="17" fill="#1B1140" font-weight="700" text-anchor="start">Свои проекты</text>
+<text x="244" y="249" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">+ подсказывает</text>
+<text x="436" y="249" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">даёт задачи и советы по твоему коду</text>
+<rect x="28" y="278" width="744" height="52" rx="12" fill="#2E2070"/>
+<rect x="28" y="278" width="196" height="52" rx="12" fill="#3D8BFF"/>
+<rect x="206" y="278" width="18" height="52" rx="0" fill="#3D8BFF"/>
+<text x="42" y="312" font-size="22" fill="#1B1140" font-weight="800" text-anchor="start">4</text>
+<text x="92" y="311" font-size="17" fill="#1B1140" font-weight="700" text-anchor="start">Направление</text>
+<text x="244" y="311" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">+ дописывает</text>
+<text x="436" y="311" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">куски, которые ты можешь объяснить</text>
+<rect x="28" y="340" width="744" height="52" rx="12" fill="#2E2070"/>
+<rect x="28" y="340" width="196" height="52" rx="12" fill="#B18CFF"/>
+<rect x="206" y="340" width="18" height="52" rx="0" fill="#B18CFF"/>
+<text x="42" y="374" font-size="22" fill="#1B1140" font-weight="800" text-anchor="start">5</text>
+<text x="92" y="373" font-size="17" fill="#1B1140" font-weight="700" text-anchor="start">Глубже</text>
+<text x="244" y="373" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">+ работает агентом</text>
+<text x="436" y="373" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">в отдельном проекте, с Git и тестами</text>
+</svg>

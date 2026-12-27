@@ -1,6 +1,7 @@
 """Собирает картинки для README.md: python3 assets/build_visuals.py
 
-Все числа лежат в списках ниже. Обновил таблицу в README — обнови их и запусти скрипт.
+Все числа лежат в списках ниже. Изменились данные — поправь их, запусти скрипт
+и обнови подпись alt у картинки в README.
 Сторонние библиотеки не нужны.
 """
 
@@ -116,47 +117,108 @@ def calendar():
 
 
 def salaries():
-    # Медианы, тыс. ₽ в месяц: джуниор, мидл, сеньор. Хабр Карьера, 1-е полугодие 2026 года
+    # Медианы, тыс. ₽ в месяц: джуниор, мидл, сеньор.
+    # Калькулятор зарплат Хабр Карьеры, 27 декабря 2026 года
     rows = [
-        ("ML-разработчик (AI)", 111, 225, 411),
-        ("Data Scientist", 136, 238, 390),
-        ("Инженер данных", 133, 243, 383),
-        ("DevOps", 113, 223, 373),
-        ("Бэкенд", 108, 221, 342),
-        ("Фронтенд", 87, 194, 333),
-        ("Автотестирование", 108, 197, 313),
-        ("Аналитик данных", 111, 188, 302),
-        ("Ручное тестирование", 84, 144, 221),
+        ("Data Scientist", 113, 238, 380),
+        ("ML-разработчик (AI)", 113, 221, 367),
+        ("DevOps", 110, 223, 352),
+        ("Бэкенд", 98, 218, 346),
+        ("Инженер данных", 137, 230, 342),
+        ("Фронтенд", 88, 189, 336),
+        ("Автотестирование", 108, 202, 303),
+        ("Аналитик данных", 103, 181, 292),
+        ("Ручное тестирование", 79, 143, 222),
     ]
-    average = 110
+    average = 109  # Росстат, январь–август 2026 года
     colors = ["#CFE1FF", "#7FB0FF", BLUE]
-    left, right, top, step = 232, 752, 150, 34
-    height = top + step * len(rows) + 62
+    left, right, top, step = 226, 770, 150, 44
+    height = top + step * len(rows) + 44
 
     def pos(value):
-        return left + (right - left) * value / 450
+        return left + (right - left) * value / 410
 
     bottom = top + step * len(rows)
     parts = [
         text(28, 44, "Опыт меняет зарплату сильнее, чем направление", 25, INK, 800),
-        text(28, 70, "Медианы в IT, тыс. ₽ в месяц, Россия, первое полугодие 2026 года", 16, MUTED),
+        text(28, 70, "Медианы в IT, тыс. ₽ в месяц, Россия, декабрь 2026 года", 16, MUTED),
     ]
     for i, name in enumerate(["джуниор", "мидл", "сеньор"]):
         parts += [f'<circle cx="{35 + i * 112}" cy="94" r="7" fill="{colors[i]}"/>', text(48 + i * 112, 100, name, 16)]
-    for tick in (0, 100, 200, 300, 400):
-        parts += [line(pos(tick), top - 8, pos(tick), bottom), text(pos(tick), bottom + 20, tick, 15, MUTED, anchor="middle")]
     parts += [
-        line(pos(average), top - 14, pos(average), bottom, YELLOW, 2, "5 5"),
-        text(pos(average), top - 20, "средняя зарплата в стране: 110", 15, YELLOW, anchor="middle"),
+        line(pos(average), top - 12, pos(average), bottom, YELLOW, 2, "5 5"),
+        text(pos(average), top - 18, f"средняя зарплата в стране: {average}", 15, YELLOW, anchor="middle"),
     ]
     for r, (name, *values) in enumerate(rows):
-        y = top + step * r + 15
+        y = top + step * r + 28
         parts += [text(28, y + 6, name, 17), line(pos(values[0]), y, pos(values[2]), y, "#6C5CB8", 3)]
         for value, color in zip(values, colors):
-            parts.append(f'<circle cx="{pos(value):.1f}" cy="{y}" r="7" fill="{color}" stroke="{BG}" stroke-width="2"/>')
-        parts.append(text(pos(values[2]) + 14, y + 6, values[2], 16, INK, 600))
-    parts.append(text(28, height - 14, "Источники: Хабр Карьера; Росстат, май 2026", 14, MUTED))
-    save("salaries.svg", height, "Медианные зарплаты в IT по направлениям и уровням, точные числа в таблице ниже", parts)
+            x = pos(value)
+            parts += [
+                f'<circle cx="{x:.1f}" cy="{y}" r="7" fill="{color}" stroke="{BG}" stroke-width="2"/>',
+                f'<text x="{x:.1f}" y="{y - 12}" font-size="16" font-weight="600" text-anchor="middle" fill="{INK}" '
+                f'stroke="{BG}" stroke-width="4" paint-order="stroke">{value}</text>',
+            ]
+    parts.append(text(28, height - 14, "Источники: калькулятор Хабр Карьеры; Росстат, январь–август 2026", 14, MUTED))
+    save("salaries.svg", height, "Медианные зарплаты в IT, тыс. ₽ (джуниор, мидл, сеньор). "
+         + "; ".join(f"{n}: {a}, {b}, {c}" for n, a, b, c in rows), parts)
+
+
+def projects():
+    groups = [
+        ("Шаг 1", "Scratch", "#A6C947", [
+            ("Открытка с анимацией", "порядок команд, события"),
+            ("Догонялки или лабиринт", "циклы, касания, условия"),
+            ("Викторина со счётом", "переменные"),
+        ]),
+        ("Шаг 2", "Python", GREEN, [
+            ("«Угадай число»", "ввод, while, if"),
+            ("Калькулятор оценок", "списки, функции"),
+            ("«Виселица»", "строки, игровой цикл"),
+        ]),
+        ("Шаг 3", "Свои проекты", "#45B0B0", [
+            ("Змейка на Pygame", "координаты, столкновения"),
+            ("Чат-бот для класса", "библиотеки, секретный токен"),
+            ("Сайт-портфолио", "HTML, CSS, публикация"),
+        ]),
+        ("Шаг 4", "Направление", BLUE, [("Проект для других людей", "всё сразу и отзывы")]),
+    ]
+    parts = [text(28, 44, "Десять проектов: от открытки до своей программы", 25, INK, 800)]
+    y, number = 72, 1
+    for step, kind, color, items in groups:
+        tall = 40 * len(items) + 8 if len(items) > 1 else 56
+        parts += [
+            rect(28, y, 744, tall, PANEL, 12), rect(28, y, 140, tall, color, 12), rect(150, y, 18, tall, color),
+            text(42, y + tall / 2 - 3, step, 20, DARK, 800), text(42, y + tall / 2 + 18, kind, 16, DARK),
+        ]
+        for i, (name, skill) in enumerate(items):
+            row = y + tall / 2 + 6 + (i - (len(items) - 1) / 2) * 40
+            parts += [
+                text(208, row, number, 18, YELLOW, 800, "end"),
+                text(222, row, name, 18, INK, 700), text(500, row, skill, 17, MUTED),
+            ]
+            number += 1
+        y += tall + 10
+    save("projects.svg", y + 14, "Десять проектов по шагам", parts)
+
+
+def ai_steps():
+    rows = [
+        ("0–1", "Scratch", "не нужен", "если интересно — вместе со взрослым", "#A6C947"),
+        ("2", "Первый язык", "объясняет", "ошибку или тему; код пишешь сам", GREEN),
+        ("3", "Свои проекты", "+ подсказывает", "даёт задачи и советы по твоему коду", "#45B0B0"),
+        ("4", "Направление", "+ дописывает", "куски, которые ты можешь объяснить", BLUE),
+        ("5", "Глубже", "+ работает агентом", "в отдельном проекте, с Git и тестами", "#B18CFF"),
+    ]
+    parts = [text(28, 44, "Что можно поручить ИИ", 25, INK, 800), text(28, 70, "Каждый шаг добавляет новое к предыдущему", 16, MUTED)]
+    for i, (step, name, main, detail, color) in enumerate(rows):
+        y = 92 + 62 * i
+        parts += [
+            rect(28, y, 744, 52, PANEL, 12), rect(28, y, 196, 52, color, 12), rect(206, y, 18, 52, color),
+            text(42, y + 34, step, 22, DARK, 800), text(92, y + 33, name, 17, DARK, 700),
+            text(244, y + 33, main, 18, INK, 700), text(436, y + 33, detail, 17, MUTED),
+        ]
+    save("ai-steps.svg", 92 + 62 * len(rows) + 14, "Что можно поручить ИИ на каждом шаге", parts)
 
 
 def bars(name, title, subtitle, rows, maximum, source):
@@ -207,10 +269,36 @@ def flow(name, title, boxes, labels=(), back="", back_to=0):
     save(name, height, title + ": " + ", ".join(f"{a} {b}".strip() for a, b in boxes), parts)
 
 
+def badges():
+    rows = [
+        # файл, подпись, значение, ширина подписи и значения, цвет, цвет текста
+        ("age", "возраст", "9–15 лет", 74, 78, YELLOW, DARK),
+        ("free", "начать", "бесплатно", 66, 88, GREEN, DARK),
+        ("checked", "проверено", "декабрь 2026", 90, 108, "#B18CFF", DARK),
+        ("license", "лицензия", "MIT", 82, 46, BLUE, DARK),
+        ("fixes", "исправления", "приветствуются", 104, 124, CORAL, DARK),
+    ]
+    (OUT / "badges").mkdir(exist_ok=True)
+    for name, label, value, left, right, color, ink in rows:
+        width = left + right
+        svg = (
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 26" width="{width}" height="26" '
+            f'role="img" aria-label="{label}: {value}" font-family="{FONT}">\n'
+            f'<clipPath id="r"><rect width="{width}" height="26" rx="6"/></clipPath>\n<g clip-path="url(#r)">\n'
+            f"{rect(0, 0, left, 26, BG)}\n{rect(left, 0, right, 26, color)}\n</g>\n"
+            f'{text(left / 2, 17.5, label, 13, INK, 500, "middle")}\n'
+            f'{text(left + right / 2, 17.5, value, 13, ink, 700, "middle")}\n</svg>\n'
+        )
+        (OUT / "badges" / f"{name}.svg").write_text(svg, encoding="utf-8")
+
+
 if __name__ == "__main__":
+    badges()
     roadmap()
     calendar()
     salaries()
+    projects()
+    ai_steps()
     bars(
         "competition.svg", "Резюме на одну вакансию", "Чем больше, тем труднее найти работу. hh.ru, 2026 год",
         [("IT, март", 22.9, "22,9", BLUE), ("IT, ноябрь", 32.6, "32,6", BLUE), ("Все профессии, ноябрь", 9.6, "9,6", "#8F82CF")],

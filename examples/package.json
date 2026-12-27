@@ -1,0 +1,8 @@
+{
+  "name": "server-example",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
