@@ -20,7 +20,7 @@ def play():
         computer = random.choice(list(beats))
         result = winner(player, computer)
         score[result] += 1
-        print(f"Мой ход: {computer}. Победа: {result}. Счёт {score['ты']}:{score['компьютер']}")
+        print(f"Мой ход: {computer}. Итог: {result}. Счёт {score['ты']}:{score['компьютер']}")
     print("Игра окончена")
 
 

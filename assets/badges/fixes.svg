@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 26" width="228" height="26" role="img" aria-label="исправления: приветствуются" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
 <clipPath id="r"><rect width="228" height="26" rx="6"/></clipPath>
 <g clip-path="url(#r)">
-<rect x="0" y="0" width="104" height="26" rx="0" fill="#221657"/>
+<rect x="0" y="0" width="104" height="26" rx="0" fill="#172554"/>
 <rect x="104" y="0" width="124" height="26" rx="0" fill="#FF4F6D"/>
 </g>
-<text x="52" y="17.5" font-size="13" fill="#F4F1FF" font-weight="500" text-anchor="middle">исправления</text>
-<text x="166" y="17.5" font-size="13" fill="#1B1140" font-weight="700" text-anchor="middle">приветствуются</text>
+<text x="52" y="17.5" font-size="13" fill="#F8FAFC" font-weight="500" text-anchor="middle">исправления</text>
+<text x="166" y="17.5" font-size="13" fill="#0F172A" font-weight="700" text-anchor="middle">приветствуются</text>
 </svg>
