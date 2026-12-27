@@ -16,6 +16,13 @@
 | [main.go](main.go) | тот же сервер на Go | Go | `go run main.go` |
 | [site_test.py](site_test.py) | сам заполняет форму в браузере | Chrome и `pip install selenium` | `python site_test.py` |
 
+**Ещё три папки:**
+
+- [languages](languages/) — одна задача на семи языках
+- [rock_paper_scissors](rock_paper_scissors/) — игра «камень, ножницы, бумага» и тесты к ней:
+  `pip install pytest`, потом `python -m pytest rock_paper_scissors`
+- [bugs](bugs/) — найди ошибку в готовом коде
+
 - На macOS и Linux пиши `python3` вместо `python`
 - Все библиотеки для Python сразу: `pip install -r requirements.txt`
 - Не ставится или не запускается? Смотри [установку](../README.md#установка-python-на-свой-компьютер)
