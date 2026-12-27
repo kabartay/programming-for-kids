@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 230" width="800" height="230" role="img" aria-label="Как код попадает на GitHub: Файлы твоя папка, Отобрано для версии, История всех версий, GitHub в интернете" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="800" height="230" rx="24" fill="#221657"/>
+<text x="28" y="44" font-size="24" fill="#F4F1FF" font-weight="800" text-anchor="start">Как код попадает на GitHub</text>
+<rect x="28" y="74" width="127.5" height="92" rx="12" fill="#2E2070"/>
+<rect x="40" y="86" width="26" height="5" rx="2" fill="#FFBF1F"/>
+<text x="40" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Файлы</text>
+<text x="40" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">твоя папка</text>
+<line x1="160.5" y1="120" x2="221.5" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M228.5 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<text x="194.5" y="108" font-size="14" fill="#FFBF1F" font-weight="700" text-anchor="middle">add</text>
+<rect x="233.5" y="74" width="127.5" height="92" rx="12" fill="#2E2070"/>
+<rect x="245.5" y="86" width="26" height="5" rx="2" fill="#A6C947"/>
+<text x="245.5" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Отобрано</text>
+<text x="245.5" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">для версии</text>
+<line x1="366" y1="120" x2="427" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M434.0 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<text x="400" y="108" font-size="14" fill="#FFBF1F" font-weight="700" text-anchor="middle">commit</text>
+<rect x="439" y="74" width="127.5" height="92" rx="12" fill="#2E2070"/>
+<rect x="451" y="86" width="26" height="5" rx="2" fill="#4CC36B"/>
+<text x="451" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">История</text>
+<text x="451" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">всех версий</text>
+<line x1="571.5" y1="120" x2="632.5" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M639.5 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<text x="605.5" y="108" font-size="14" fill="#FFBF1F" font-weight="700" text-anchor="middle">push</text>
+<rect x="644.5" y="74" width="127.5" height="92" rx="12" fill="#2E2070"/>
+<rect x="656.5" y="86" width="26" height="5" rx="2" fill="#45B0B0"/>
+<text x="656.5" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">GitHub</text>
+<text x="656.5" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">в интернете</text>
+<path d="M708.2 171 V190 q0 10 -10 10 H101.8 q-10 0 -10 -10 V179" fill="none" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M91.8 171 l-6 9 h12z" fill="#F4F1FF"/>
+<rect x="353.2" y="187" width="93.6" height="26" rx="0" fill="#221657"/>
+<text x="400" y="205" font-size="15" fill="#FFBF1F" font-weight="700" text-anchor="middle">git pull</text>
+</svg>

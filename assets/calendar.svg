@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 448" width="800" height="448" role="img" aria-label="Календарь учебного года: наборы на программы и этапы олимпиад" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="800" height="448" rx="24" fill="#221657"/>
+<text x="28" y="44" font-size="26" fill="#F4F1FF" font-weight="800" text-anchor="start">Когда что происходит</text>
+<rect x="28" y="60" width="14" height="14" rx="4" fill="#C98500"/>
+<text x="50" y="73" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">запись и отбор</text>
+<rect x="190" y="60" width="14" height="14" rx="4" fill="#3D8BFF"/>
+<text x="212" y="73" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">соревнования и события</text>
+<text x="270" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">авг</text>
+<line x1="248" y1="114" x2="248" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="314" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">сен</text>
+<line x1="292" y1="114" x2="292" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="358" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">окт</text>
+<line x1="336" y1="114" x2="336" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="402" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">ноя</text>
+<line x1="380" y1="114" x2="380" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="446" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">дек</text>
+<line x1="424" y1="114" x2="424" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="490" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">янв</text>
+<line x1="468" y1="114" x2="468" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="534" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">фев</text>
+<line x1="512" y1="114" x2="512" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="578" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">мар</text>
+<line x1="556" y1="114" x2="556" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="622" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">апр</text>
+<line x1="600" y1="114" x2="600" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="666" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">май</text>
+<line x1="644" y1="114" x2="644" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="710" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">июн</text>
+<line x1="688" y1="114" x2="688" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="754" y="104" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="middle">июл</text>
+<line x1="732" y1="114" x2="732" y2="428" stroke="#4A3B94" stroke-width="1"/>
+<text x="28" y="137" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Т-Поколение: отбор</text>
+<rect x="250" y="123" width="40" height="18" rx="6" fill="#C98500"/>
+<text x="28" y="171" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Яндекс Лицей: набор</text>
+<rect x="285.2" y="157" width="22.4" height="18" rx="6" fill="#C98500"/>
+<rect x="470" y="157" width="40" height="18" rx="6" fill="#C98500"/>
+<text x="28" y="205" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">«Код будущего»: набор</text>
+<rect x="285.2" y="191" width="48.8" height="18" rx="6" fill="#C98500"/>
+<text x="28" y="239" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">ВсОШ: школьный этап</text>
+<rect x="294" y="225" width="84" height="18" rx="6" fill="#3D8BFF"/>
+<text x="28" y="273" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">ВсОШ: муниципальный</text>
+<rect x="382" y="259" width="84" height="18" rx="6" fill="#3D8BFF"/>
+<text x="28" y="307" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">«Час ИИ»</text>
+<rect x="426" y="293" width="40" height="18" rx="6" fill="#3D8BFF"/>
+<text x="28" y="341" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">ВсОШ: региональный</text>
+<rect x="470" y="327" width="84" height="18" rx="6" fill="#3D8BFF"/>
+<text x="28" y="375" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">ВсОШ: финал</text>
+<rect x="558" y="361" width="84" height="18" rx="6" fill="#3D8BFF"/>
+<text x="28" y="409" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">IT-куб, Кванториум</text>
+<rect x="720.8" y="395" width="53.2" height="18" rx="6" fill="#C98500"/>
+</svg>

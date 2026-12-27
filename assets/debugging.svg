@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 194" width="800" height="194" role="img" aria-label="Программа не работает? Иди по порядку: Прочитай ошибку, Проверь print(), Сократи код, Объясни утёнку, Поищи ошибку, Спроси человека" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="800" height="194" rx="24" fill="#221657"/>
+<text x="28" y="44" font-size="24" fill="#F4F1FF" font-weight="800" text-anchor="start">Программа не работает? Иди по порядку</text>
+<rect x="28" y="74" width="102.333" height="92" rx="12" fill="#2E2070"/>
+<rect x="40" y="86" width="26" height="5" rx="2" fill="#FFBF1F"/>
+<text x="40" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Прочитай</text>
+<text x="40" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">ошибку</text>
+<line x1="135.333" y1="120" x2="144.333" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M151.3 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<rect x="156.333" y="74" width="102.333" height="92" rx="12" fill="#2E2070"/>
+<rect x="168.333" y="86" width="26" height="5" rx="2" fill="#A6C947"/>
+<text x="168.333" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Проверь</text>
+<text x="168.333" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">print()</text>
+<line x1="263.667" y1="120" x2="272.667" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M279.7 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<rect x="284.667" y="74" width="102.333" height="92" rx="12" fill="#2E2070"/>
+<rect x="296.667" y="86" width="26" height="5" rx="2" fill="#4CC36B"/>
+<text x="296.667" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Сократи</text>
+<text x="296.667" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">код</text>
+<line x1="392" y1="120" x2="401" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M408.0 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<rect x="413" y="74" width="102.333" height="92" rx="12" fill="#2E2070"/>
+<rect x="425" y="86" width="26" height="5" rx="2" fill="#45B0B0"/>
+<text x="425" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Объясни</text>
+<text x="425" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">утёнку</text>
+<line x1="520.333" y1="120" x2="529.333" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M536.3 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<rect x="541.333" y="74" width="102.333" height="92" rx="12" fill="#2E2070"/>
+<rect x="553.333" y="86" width="26" height="5" rx="2" fill="#3D8BFF"/>
+<text x="553.333" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Поищи</text>
+<text x="553.333" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">ошибку</text>
+<line x1="648.667" y1="120" x2="657.667" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M664.7 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<rect x="669.667" y="74" width="102.333" height="92" rx="12" fill="#2E2070"/>
+<rect x="681.667" y="86" width="26" height="5" rx="2" fill="#B18CFF"/>
+<text x="681.667" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Спроси</text>
+<text x="681.667" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">человека</text>
+</svg>

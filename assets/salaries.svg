@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 518" width="800" height="518" role="img" aria-label="Медианные зарплаты в IT по направлениям и уровням, точные числа в таблице ниже" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="800" height="518" rx="24" fill="#221657"/>
+<text x="28" y="44" font-size="25" fill="#F4F1FF" font-weight="800" text-anchor="start">Опыт меняет зарплату сильнее, чем направление</text>
+<text x="28" y="70" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">Медианы в IT, тыс. ₽ в месяц, Россия, первое полугодие 2026 года</text>
+<circle cx="35" cy="94" r="7" fill="#CFE1FF"/>
+<text x="48" y="100" font-size="16" fill="#F4F1FF" font-weight="400" text-anchor="start">джуниор</text>
+<circle cx="147" cy="94" r="7" fill="#7FB0FF"/>
+<text x="160" y="100" font-size="16" fill="#F4F1FF" font-weight="400" text-anchor="start">мидл</text>
+<circle cx="259" cy="94" r="7" fill="#3D8BFF"/>
+<text x="272" y="100" font-size="16" fill="#F4F1FF" font-weight="400" text-anchor="start">сеньор</text>
+<line x1="232" y1="142" x2="232" y2="456" stroke="#4A3B94" stroke-width="1"/>
+<text x="232" y="476" font-size="15" fill="#C3B9EE" font-weight="400" text-anchor="middle">0</text>
+<line x1="347.556" y1="142" x2="347.556" y2="456" stroke="#4A3B94" stroke-width="1"/>
+<text x="347.556" y="476" font-size="15" fill="#C3B9EE" font-weight="400" text-anchor="middle">100</text>
+<line x1="463.111" y1="142" x2="463.111" y2="456" stroke="#4A3B94" stroke-width="1"/>
+<text x="463.111" y="476" font-size="15" fill="#C3B9EE" font-weight="400" text-anchor="middle">200</text>
+<line x1="578.667" y1="142" x2="578.667" y2="456" stroke="#4A3B94" stroke-width="1"/>
+<text x="578.667" y="476" font-size="15" fill="#C3B9EE" font-weight="400" text-anchor="middle">300</text>
+<line x1="694.222" y1="142" x2="694.222" y2="456" stroke="#4A3B94" stroke-width="1"/>
+<text x="694.222" y="476" font-size="15" fill="#C3B9EE" font-weight="400" text-anchor="middle">400</text>
+<line x1="359.111" y1="136" x2="359.111" y2="456" stroke="#FFBF1F" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="359.111" y="130" font-size="15" fill="#FFBF1F" font-weight="400" text-anchor="middle">средняя зарплата в стране: 110</text>
+<text x="28" y="171" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">ML-разработчик (AI)</text>
+<line x1="360.267" y1="165" x2="706.933" y2="165" stroke="#6C5CB8" stroke-width="3"/>
+<circle cx="360.3" cy="165" r="7" fill="#CFE1FF" stroke="#221657" stroke-width="2"/>
+<circle cx="492.0" cy="165" r="7" fill="#7FB0FF" stroke="#221657" stroke-width="2"/>
+<circle cx="706.9" cy="165" r="7" fill="#3D8BFF" stroke="#221657" stroke-width="2"/>
+<text x="720.933" y="171" font-size="16" fill="#F4F1FF" font-weight="600" text-anchor="start">411</text>
+<text x="28" y="205" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Data Scientist</text>
+<line x1="389.156" y1="199" x2="682.667" y2="199" stroke="#6C5CB8" stroke-width="3"/>
+<circle cx="389.2" cy="199" r="7" fill="#CFE1FF" stroke="#221657" stroke-width="2"/>
+<circle cx="507.0" cy="199" r="7" fill="#7FB0FF" stroke="#221657" stroke-width="2"/>
+<circle cx="682.7" cy="199" r="7" fill="#3D8BFF" stroke="#221657" stroke-width="2"/>
+<text x="696.667" y="205" font-size="16" fill="#F4F1FF" font-weight="600" text-anchor="start">390</text>
+<text x="28" y="239" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Инженер данных</text>
+<line x1="385.689" y1="233" x2="674.578" y2="233" stroke="#6C5CB8" stroke-width="3"/>
+<circle cx="385.7" cy="233" r="7" fill="#CFE1FF" stroke="#221657" stroke-width="2"/>
+<circle cx="512.8" cy="233" r="7" fill="#7FB0FF" stroke="#221657" stroke-width="2"/>
+<circle cx="674.6" cy="233" r="7" fill="#3D8BFF" stroke="#221657" stroke-width="2"/>
+<text x="688.578" y="239" font-size="16" fill="#F4F1FF" font-weight="600" text-anchor="start">383</text>
+<text x="28" y="273" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">DevOps</text>
+<line x1="362.578" y1="267" x2="663.022" y2="267" stroke="#6C5CB8" stroke-width="3"/>
+<circle cx="362.6" cy="267" r="7" fill="#CFE1FF" stroke="#221657" stroke-width="2"/>
+<circle cx="489.7" cy="267" r="7" fill="#7FB0FF" stroke="#221657" stroke-width="2"/>
+<circle cx="663.0" cy="267" r="7" fill="#3D8BFF" stroke="#221657" stroke-width="2"/>
+<text x="677.022" y="273" font-size="16" fill="#F4F1FF" font-weight="600" text-anchor="start">373</text>
+<text x="28" y="307" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Бэкенд</text>
+<line x1="356.8" y1="301" x2="627.2" y2="301" stroke="#6C5CB8" stroke-width="3"/>
+<circle cx="356.8" cy="301" r="7" fill="#CFE1FF" stroke="#221657" stroke-width="2"/>
+<circle cx="487.4" cy="301" r="7" fill="#7FB0FF" stroke="#221657" stroke-width="2"/>
+<circle cx="627.2" cy="301" r="7" fill="#3D8BFF" stroke="#221657" stroke-width="2"/>
+<text x="641.2" y="307" font-size="16" fill="#F4F1FF" font-weight="600" text-anchor="start">342</text>
+<text x="28" y="341" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Фронтенд</text>
+<line x1="332.533" y1="335" x2="616.8" y2="335" stroke="#6C5CB8" stroke-width="3"/>
+<circle cx="332.5" cy="335" r="7" fill="#CFE1FF" stroke="#221657" stroke-width="2"/>
+<circle cx="456.2" cy="335" r="7" fill="#7FB0FF" stroke="#221657" stroke-width="2"/>
+<circle cx="616.8" cy="335" r="7" fill="#3D8BFF" stroke="#221657" stroke-width="2"/>
+<text x="630.8" y="341" font-size="16" fill="#F4F1FF" font-weight="600" text-anchor="start">333</text>
+<text x="28" y="375" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Автотестирование</text>
+<line x1="356.8" y1="369" x2="593.689" y2="369" stroke="#6C5CB8" stroke-width="3"/>
+<circle cx="356.8" cy="369" r="7" fill="#CFE1FF" stroke="#221657" stroke-width="2"/>
+<circle cx="459.6" cy="369" r="7" fill="#7FB0FF" stroke="#221657" stroke-width="2"/>
+<circle cx="593.7" cy="369" r="7" fill="#3D8BFF" stroke="#221657" stroke-width="2"/>
+<text x="607.689" y="375" font-size="16" fill="#F4F1FF" font-weight="600" text-anchor="start">313</text>
+<text x="28" y="409" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Аналитик данных</text>
+<line x1="360.267" y1="403" x2="580.978" y2="403" stroke="#6C5CB8" stroke-width="3"/>
+<circle cx="360.3" cy="403" r="7" fill="#CFE1FF" stroke="#221657" stroke-width="2"/>
+<circle cx="449.2" cy="403" r="7" fill="#7FB0FF" stroke="#221657" stroke-width="2"/>
+<circle cx="581.0" cy="403" r="7" fill="#3D8BFF" stroke="#221657" stroke-width="2"/>
+<text x="594.978" y="409" font-size="16" fill="#F4F1FF" font-weight="600" text-anchor="start">302</text>
+<text x="28" y="443" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Ручное тестирование</text>
+<line x1="329.067" y1="437" x2="487.378" y2="437" stroke="#6C5CB8" stroke-width="3"/>
+<circle cx="329.1" cy="437" r="7" fill="#CFE1FF" stroke="#221657" stroke-width="2"/>
+<circle cx="398.4" cy="437" r="7" fill="#7FB0FF" stroke="#221657" stroke-width="2"/>
+<circle cx="487.4" cy="437" r="7" fill="#3D8BFF" stroke="#221657" stroke-width="2"/>
+<text x="501.378" y="443" font-size="16" fill="#F4F1FF" font-weight="600" text-anchor="start">221</text>
+<text x="28" y="504" font-size="14" fill="#C3B9EE" font-weight="400" text-anchor="start">Источники: Хабр Карьера; Росстат, май 2026</text>
+</svg>
