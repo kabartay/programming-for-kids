@@ -1263,13 +1263,13 @@ git push -u origin main
 
 ### Какие помощники есть
 
-| | Помощник | Кто делает | С какого возраста |
-|:---:|---|---|---|
-| <img src="assets/logos/alice.png" width="40" alt="Логотип Алисы AI"> | **[Алиса AI](https://alice.yandex.ru)** | Яндекс | до 18 — с согласия родителей и под их контролем |
-| <img src="assets/logos/gigachat.png" width="40" alt="Логотип GigaChat"> | **[GigaChat](https://giga.chat)** | Сбер | смотри условия на сайте вместе с родителями |
-| <img src="assets/logos/chatgpt.png" width="40" alt="Логотип ChatGPT"> | **[ChatGPT](https://chatgpt.com)** | OpenAI | с 13; до 18 — с разрешения родителей |
-| <img src="assets/logos/claude.png" width="40" alt="Логотип Claude"> | **[Claude](https://claude.ai)** | Anthropic | **только с 18**, согласие родителей не помогает |
-| <img src="assets/logos/gemini.png" width="40" alt="Логотип Gemini"> | **[Gemini](https://gemini.google.com)** | Google | с 13, в некоторых странах позже |
+| Помощник | Кто делает | С какого возраста |
+|:---:|---|---|
+| <img src="assets/logos/alice.png" width="40" alt="Логотип Алисы AI"><br>**[Алиса AI](https://alice.yandex.ru)** | Яндекс | до 18 — с согласия родителей и под их контролем |
+| <img src="assets/logos/gigachat.png" width="40" alt="Логотип GigaChat"><br>**[GigaChat](https://giga.chat)** | Сбер | смотри условия на сайте вместе с родителями |
+| <img src="assets/logos/chatgpt.png" width="40" alt="Логотип ChatGPT"><br>**[ChatGPT](https://chatgpt.com)** | OpenAI | с 13; до 18 — с разрешения родителей |
+| <img src="assets/logos/claude.png" width="40" alt="Логотип Claude"><br>**[Claude](https://claude.ai)** | Anthropic | **только с 18**, согласие родителей не помогает |
+| <img src="assets/logos/gemini.png" width="40" alt="Логотип Gemini"><br>**[Gemini](https://gemini.google.com)** | Google | с 13, в некоторых странах позже |
 
 Правила проверены в декабре 2026 года и могут измениться. Заводи аккаунт вместе с родителями
 и не прибавляй себе возраст: такой аккаунт могут закрыть.
