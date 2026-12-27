@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 278" width="800" height="278" role="img" aria-label="Резюме на одну вакансию. IT, март: 22,9; IT, ноябрь: 32,6; Все профессии, ноябрь: 9,6" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="800" height="278" rx="24" fill="#221657"/>
+<text x="28" y="44" font-size="25" fill="#F4F1FF" font-weight="800" text-anchor="start">Резюме на одну вакансию</text>
+<text x="28" y="70" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">Чем больше, тем труднее найти работу. hh.ru, 2026 год</text>
+<text x="28" y="121" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">IT, март</text>
+<rect x="268" y="103" width="299.782" height="24" rx="4" fill="#3D8BFF"/>
+<text x="579.782" y="123" font-size="20" fill="#F4F1FF" font-weight="800" text-anchor="start">22,9</text>
+<text x="28" y="167" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">IT, ноябрь</text>
+<rect x="268" y="149" width="426.764" height="24" rx="4" fill="#3D8BFF"/>
+<text x="706.764" y="169" font-size="20" fill="#F4F1FF" font-weight="800" text-anchor="start">32,6</text>
+<text x="28" y="213" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Все профессии, ноябрь</text>
+<rect x="268" y="195" width="125.673" height="24" rx="4" fill="#8F82CF"/>
+<text x="405.673" y="215" font-size="20" fill="#F4F1FF" font-weight="800" text-anchor="start">9,6</text>
+<line x1="268" y1="96" x2="268" y2="230" stroke="#C3B9EE" stroke-width="1"/>
+<text x="28" y="264" font-size="14" fill="#C3B9EE" font-weight="400" text-anchor="start">Источник: обзор Tproger по данным hh.ru, декабрь 2026</text>
+</svg>
