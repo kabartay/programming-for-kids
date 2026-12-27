@@ -1,54 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 566" width="800" height="566" role="img" aria-label="Десять проектов по шагам" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
-<rect x="0" y="0" width="800" height="566" rx="24" fill="#221657"/>
-<text x="28" y="44" font-size="25" fill="#F4F1FF" font-weight="800" text-anchor="start">Десять проектов: от открытки до своей программы</text>
-<rect x="28" y="72" width="744" height="128" rx="12" fill="#2E2070"/>
+<rect x="0" y="0" width="800" height="566" rx="24" fill="#172554"/>
+<text x="28" y="44" font-size="25" fill="#F8FAFC" font-weight="800" text-anchor="start">Десять проектов: от открытки до своей программы</text>
+<rect x="28" y="72" width="744" height="128" rx="12" fill="#1E3A8A"/>
 <rect x="28" y="72" width="140" height="128" rx="12" fill="#A6C947"/>
 <rect x="150" y="72" width="18" height="128" rx="0" fill="#A6C947"/>
-<text x="42" y="133" font-size="20" fill="#1B1140" font-weight="800" text-anchor="start">Шаг 1</text>
-<text x="42" y="154" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">Scratch</text>
+<text x="42" y="133" font-size="20" fill="#0F172A" font-weight="800" text-anchor="start">Шаг 1</text>
+<text x="42" y="154" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">Scratch</text>
 <text x="208" y="102" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">1</text>
-<text x="222" y="102" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">Открытка с анимацией</text>
-<text x="500" y="102" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">порядок команд, события</text>
+<text x="222" y="102" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">Открытка с анимацией</text>
+<text x="500" y="102" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">порядок команд, события</text>
 <text x="208" y="142" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">2</text>
-<text x="222" y="142" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">Догонялки или лабиринт</text>
-<text x="500" y="142" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">циклы, касания, условия</text>
+<text x="222" y="142" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">Догонялки или лабиринт</text>
+<text x="500" y="142" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">циклы, касания, условия</text>
 <text x="208" y="182" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">3</text>
-<text x="222" y="182" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">Викторина со счётом</text>
-<text x="500" y="182" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">переменные</text>
-<rect x="28" y="210" width="744" height="128" rx="12" fill="#2E2070"/>
+<text x="222" y="182" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">Викторина со счётом</text>
+<text x="500" y="182" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">переменные</text>
+<rect x="28" y="210" width="744" height="128" rx="12" fill="#1E3A8A"/>
 <rect x="28" y="210" width="140" height="128" rx="12" fill="#4CC36B"/>
 <rect x="150" y="210" width="18" height="128" rx="0" fill="#4CC36B"/>
-<text x="42" y="271" font-size="20" fill="#1B1140" font-weight="800" text-anchor="start">Шаг 2</text>
-<text x="42" y="292" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">Python</text>
+<text x="42" y="271" font-size="20" fill="#0F172A" font-weight="800" text-anchor="start">Шаг 2</text>
+<text x="42" y="292" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">Python</text>
 <text x="208" y="240" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">4</text>
-<text x="222" y="240" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">«Угадай число»</text>
-<text x="500" y="240" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">ввод, while, if</text>
+<text x="222" y="240" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">«Угадай число»</text>
+<text x="500" y="240" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">ввод, while, if</text>
 <text x="208" y="280" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">5</text>
-<text x="222" y="280" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">Калькулятор оценок</text>
-<text x="500" y="280" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">списки, функции</text>
+<text x="222" y="280" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">Калькулятор оценок</text>
+<text x="500" y="280" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">списки, функции</text>
 <text x="208" y="320" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">6</text>
-<text x="222" y="320" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">«Виселица»</text>
-<text x="500" y="320" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">строки, игровой цикл</text>
-<rect x="28" y="348" width="744" height="128" rx="12" fill="#2E2070"/>
+<text x="222" y="320" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">«Виселица»</text>
+<text x="500" y="320" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">строки, игровой цикл</text>
+<rect x="28" y="348" width="744" height="128" rx="12" fill="#1E3A8A"/>
 <rect x="28" y="348" width="140" height="128" rx="12" fill="#45B0B0"/>
 <rect x="150" y="348" width="18" height="128" rx="0" fill="#45B0B0"/>
-<text x="42" y="409" font-size="20" fill="#1B1140" font-weight="800" text-anchor="start">Шаг 3</text>
-<text x="42" y="430" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">Свои проекты</text>
+<text x="42" y="409" font-size="20" fill="#0F172A" font-weight="800" text-anchor="start">Шаг 3</text>
+<text x="42" y="430" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">Свои проекты</text>
 <text x="208" y="378" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">7</text>
-<text x="222" y="378" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">Змейка на Pygame</text>
-<text x="500" y="378" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">координаты, столкновения</text>
+<text x="222" y="378" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">Змейка на Pygame</text>
+<text x="500" y="378" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">координаты, столкновения</text>
 <text x="208" y="418" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">8</text>
-<text x="222" y="418" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">Чат-бот для класса</text>
-<text x="500" y="418" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">библиотеки, секретный токен</text>
+<text x="222" y="418" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">Чат-бот для класса</text>
+<text x="500" y="418" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">библиотеки, секретный токен</text>
 <text x="208" y="458" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">9</text>
-<text x="222" y="458" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">Сайт-портфолио</text>
-<text x="500" y="458" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">HTML, CSS, публикация</text>
-<rect x="28" y="486" width="744" height="56" rx="12" fill="#2E2070"/>
-<rect x="28" y="486" width="140" height="56" rx="12" fill="#3D8BFF"/>
-<rect x="150" y="486" width="18" height="56" rx="0" fill="#3D8BFF"/>
-<text x="42" y="511" font-size="20" fill="#1B1140" font-weight="800" text-anchor="start">Шаг 4</text>
-<text x="42" y="532" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">Направление</text>
+<text x="222" y="458" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">Сайт-портфолио</text>
+<text x="500" y="458" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">HTML, CSS, публикация</text>
+<rect x="28" y="486" width="744" height="56" rx="12" fill="#1E3A8A"/>
+<rect x="28" y="486" width="140" height="56" rx="12" fill="#3B82F6"/>
+<rect x="150" y="486" width="18" height="56" rx="0" fill="#3B82F6"/>
+<text x="42" y="511" font-size="20" fill="#0F172A" font-weight="800" text-anchor="start">Шаг 4</text>
+<text x="42" y="532" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">Направление</text>
 <text x="208" y="520" font-size="18" fill="#FFBF1F" font-weight="800" text-anchor="end">10</text>
-<text x="222" y="520" font-size="18" fill="#F4F1FF" font-weight="700" text-anchor="start">Проект для других людей</text>
-<text x="500" y="520" font-size="17" fill="#C3B9EE" font-weight="400" text-anchor="start">всё сразу и отзывы</text>
+<text x="222" y="520" font-size="18" fill="#F8FAFC" font-weight="700" text-anchor="start">Проект для других людей</text>
+<text x="500" y="520" font-size="17" fill="#BFDBFE" font-weight="400" text-anchor="start">всё сразу и отзывы</text>
 </svg>

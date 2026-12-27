@@ -1,50 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-label="Карта пути: шесть шагов от первой пробы до своего направления" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
-<rect x="0" y="0" width="800" height="440" rx="24" fill="#221657"/>
+<rect x="0" y="0" width="800" height="440" rx="24" fill="#172554"/>
 <clipPath id="c"><rect width="800" height="440" rx="24"/></clipPath>
 <g clip-path="url(#c)">
-<circle cx="40" cy="120" r="2" fill="#F4F1FF"/>
-<circle cx="150" cy="150" r="3" fill="#F4F1FF"/>
-<circle cx="215" cy="125" r="2" fill="#F4F1FF"/>
-<circle cx="330" cy="95" r="2" fill="#F4F1FF"/>
-<circle cx="450" cy="40" r="3" fill="#F4F1FF"/>
-<circle cx="560" cy="85" r="2" fill="#F4F1FF"/>
-<circle cx="770" cy="30" r="2" fill="#F4F1FF"/>
-<text x="28" y="44" font-size="28" fill="#F4F1FF" font-weight="800" text-anchor="start">Карта пути</text>
-<text x="28" y="72" font-size="18" fill="#C3B9EE" font-weight="400" text-anchor="start">Шаг за шагом, а не по возрасту</text>
+<circle cx="40" cy="120" r="2" fill="#F8FAFC"/>
+<circle cx="150" cy="150" r="3" fill="#F8FAFC"/>
+<circle cx="215" cy="125" r="2" fill="#F8FAFC"/>
+<circle cx="330" cy="95" r="2" fill="#F8FAFC"/>
+<circle cx="450" cy="40" r="3" fill="#F8FAFC"/>
+<circle cx="560" cy="85" r="2" fill="#F8FAFC"/>
+<circle cx="770" cy="30" r="2" fill="#F8FAFC"/>
+<text x="28" y="44" font-size="28" fill="#F8FAFC" font-weight="800" text-anchor="start">Карта пути</text>
+<text x="28" y="72" font-size="18" fill="#BFDBFE" font-weight="400" text-anchor="start">Шаг за шагом, а не по возрасту</text>
 <path d="M0.0 262 h40 a6 6 0 0 0 6 6 h22 a6 6 0 0 0 6 -6 h59.3 V440 h-133.3z" fill="#FFBF1F"/>
-<text x="12" y="312" font-size="38" fill="#1B1140" font-weight="800" text-anchor="start">0</text>
-<text x="12" y="344" font-size="19" fill="#1B1140" font-weight="800" text-anchor="start">Пробую</text>
-<text x="12" y="366" font-size="18" fill="#1B1140" font-weight="700" text-anchor="start">силы</text>
-<text x="12" y="394" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">1–2 недели</text>
-<text x="12" y="419" font-size="15" fill="#1B1140" font-weight="600" text-anchor="start">✓ нравится?</text>
+<text x="12" y="312" font-size="38" fill="#0F172A" font-weight="800" text-anchor="start">0</text>
+<text x="12" y="344" font-size="19" fill="#0F172A" font-weight="800" text-anchor="start">Пробую</text>
+<text x="12" y="366" font-size="18" fill="#0F172A" font-weight="700" text-anchor="start">силы</text>
+<text x="12" y="394" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">1–2 недели</text>
+<text x="12" y="419" font-size="15" fill="#0F172A" font-weight="600" text-anchor="start">✓ нравится?</text>
 <path d="M133.3 242 h40 a6 6 0 0 0 6 6 h22 a6 6 0 0 0 6 -6 h59.3 V440 h-133.3z" fill="#A6C947"/>
-<text x="145.333" y="292" font-size="38" fill="#1B1140" font-weight="800" text-anchor="start">1</text>
-<text x="145.333" y="324" font-size="19" fill="#1B1140" font-weight="800" text-anchor="start">Блоки</text>
-<text x="145.333" y="346" font-size="18" fill="#1B1140" font-weight="700" text-anchor="start">Scratch</text>
-<text x="145.333" y="374" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">9–11 лет</text>
-<text x="145.333" y="399" font-size="15" fill="#1B1140" font-weight="600" text-anchor="start">✓ своя игра</text>
+<text x="145.333" y="292" font-size="38" fill="#0F172A" font-weight="800" text-anchor="start">1</text>
+<text x="145.333" y="324" font-size="19" fill="#0F172A" font-weight="800" text-anchor="start">Блоки</text>
+<text x="145.333" y="346" font-size="18" fill="#0F172A" font-weight="700" text-anchor="start">Scratch</text>
+<text x="145.333" y="374" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">9–11 лет</text>
+<text x="145.333" y="399" font-size="15" fill="#0F172A" font-weight="600" text-anchor="start">✓ своя игра</text>
 <path d="M266.7 222 h40 a6 6 0 0 0 6 6 h22 a6 6 0 0 0 6 -6 h59.3 V440 h-133.3z" fill="#4CC36B"/>
-<text x="278.667" y="272" font-size="38" fill="#1B1140" font-weight="800" text-anchor="start">2</text>
-<text x="278.667" y="304" font-size="19" fill="#1B1140" font-weight="800" text-anchor="start">Первый</text>
-<text x="278.667" y="326" font-size="18" fill="#1B1140" font-weight="700" text-anchor="start">язык: Python</text>
-<text x="278.667" y="354" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">с 11–12 лет</text>
-<text x="278.667" y="379" font-size="15" fill="#1B1140" font-weight="600" text-anchor="start">✓ функции</text>
+<text x="278.667" y="272" font-size="38" fill="#0F172A" font-weight="800" text-anchor="start">2</text>
+<text x="278.667" y="304" font-size="19" fill="#0F172A" font-weight="800" text-anchor="start">Первый</text>
+<text x="278.667" y="326" font-size="18" fill="#0F172A" font-weight="700" text-anchor="start">язык: Python</text>
+<text x="278.667" y="354" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">с 11–12 лет</text>
+<text x="278.667" y="379" font-size="15" fill="#0F172A" font-weight="600" text-anchor="start">✓ функции</text>
 <path d="M400.0 202 h40 a6 6 0 0 0 6 6 h22 a6 6 0 0 0 6 -6 h59.3 V440 h-133.3z" fill="#45B0B0"/>
-<text x="412" y="252" font-size="38" fill="#1B1140" font-weight="800" text-anchor="start">3</text>
-<text x="412" y="284" font-size="19" fill="#1B1140" font-weight="800" text-anchor="start">Свои</text>
-<text x="412" y="306" font-size="18" fill="#1B1140" font-weight="700" text-anchor="start">проекты</text>
-<text x="412" y="334" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">с 12–13 лет</text>
-<text x="412" y="359" font-size="15" fill="#1B1140" font-weight="600" text-anchor="start">✓ 3 проекта</text>
-<path d="M533.3 182 h40 a6 6 0 0 0 6 6 h22 a6 6 0 0 0 6 -6 h59.3 V440 h-133.3z" fill="#3D8BFF"/>
-<text x="545.333" y="232" font-size="38" fill="#1B1140" font-weight="800" text-anchor="start">4</text>
-<text x="545.333" y="264" font-size="19" fill="#1B1140" font-weight="800" text-anchor="start">Своё</text>
-<text x="545.333" y="286" font-size="18" fill="#1B1140" font-weight="700" text-anchor="start">направление</text>
-<text x="545.333" y="314" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">с 13–14 лет</text>
-<text x="545.333" y="339" font-size="15" fill="#1B1140" font-weight="600" text-anchor="start">✓ свой проект</text>
+<text x="412" y="252" font-size="38" fill="#0F172A" font-weight="800" text-anchor="start">3</text>
+<text x="412" y="284" font-size="19" fill="#0F172A" font-weight="800" text-anchor="start">Свои</text>
+<text x="412" y="306" font-size="18" fill="#0F172A" font-weight="700" text-anchor="start">проекты</text>
+<text x="412" y="334" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">с 12–13 лет</text>
+<text x="412" y="359" font-size="15" fill="#0F172A" font-weight="600" text-anchor="start">✓ 3 проекта</text>
+<path d="M533.3 182 h40 a6 6 0 0 0 6 6 h22 a6 6 0 0 0 6 -6 h59.3 V440 h-133.3z" fill="#3B82F6"/>
+<text x="545.333" y="232" font-size="38" fill="#0F172A" font-weight="800" text-anchor="start">4</text>
+<text x="545.333" y="264" font-size="19" fill="#0F172A" font-weight="800" text-anchor="start">Своё</text>
+<text x="545.333" y="286" font-size="18" fill="#0F172A" font-weight="700" text-anchor="start">направление</text>
+<text x="545.333" y="314" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">с 13–14 лет</text>
+<text x="545.333" y="339" font-size="15" fill="#0F172A" font-weight="600" text-anchor="start">✓ свой проект</text>
 <path d="M666.7 162 h40 a6 6 0 0 0 6 6 h22 a6 6 0 0 0 6 -6 h59.3 V440 h-133.3z" fill="#B18CFF"/>
-<text x="678.667" y="212" font-size="38" fill="#1B1140" font-weight="800" text-anchor="start">5</text>
-<text x="678.667" y="244" font-size="19" fill="#1B1140" font-weight="800" text-anchor="start">Глубже</text>
-<text x="678.667" y="266" font-size="18" fill="#1B1140" font-weight="700" text-anchor="start">и дальше</text>
-<text x="678.667" y="294" font-size="16" fill="#1B1140" font-weight="400" text-anchor="start">с 15 лет</text>
-<g transform="translate(728 92) rotate(28) scale(.95)"><path d="M-9 34 Q0 70 9 34z" fill="#FFBF1F"/><path d="M-14 18l-14 20 14-4zM14 18l14 20-14-4z" fill="#FF4F6D"/><path d="M0-46C22-24 20 14 14 34h-28C-20 14-22-24 0-46z" fill="#F4F1FF"/><path d="M0-46C9-37 14-27 16-18h-32C-14-27-9-37 0-46z" fill="#FF4F6D"/><circle cy="2" r="8.5" fill="#3D8BFF" stroke="#1B1140" stroke-width="3.5"/></g></g>
+<text x="678.667" y="212" font-size="38" fill="#0F172A" font-weight="800" text-anchor="start">5</text>
+<text x="678.667" y="244" font-size="19" fill="#0F172A" font-weight="800" text-anchor="start">Глубже</text>
+<text x="678.667" y="266" font-size="18" fill="#0F172A" font-weight="700" text-anchor="start">и дальше</text>
+<text x="678.667" y="294" font-size="16" fill="#0F172A" font-weight="400" text-anchor="start">с 15 лет</text>
+<g transform="translate(728 92) rotate(28) scale(.95)"><path d="M-9 34 Q0 70 9 34z" fill="#FFBF1F"/><path d="M-14 18l-14 20 14-4zM14 18l14 20-14-4z" fill="#FF4F6D"/><path d="M0-46C22-24 20 14 14 34h-28C-20 14-22-24 0-46z" fill="#F8FAFC"/><path d="M0-46C9-37 14-27 16-18h-32C-14-27-9-37 0-46z" fill="#FF4F6D"/><circle cy="2" r="8.5" fill="#3B82F6" stroke="#0F172A" stroke-width="3.5"/></g></g>
 </svg>

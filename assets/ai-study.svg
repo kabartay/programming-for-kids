@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 232" width="800" height="232" role="img" aria-label="С ИИ сделали, но поняли хуже. Работали с ИИ: 50%; Работали без ИИ: 67%" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
-<rect x="0" y="0" width="800" height="232" rx="24" fill="#221657"/>
-<text x="28" y="44" font-size="25" fill="#F4F1FF" font-weight="800" text-anchor="start">С ИИ сделали, но поняли хуже</text>
-<text x="28" y="70" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">Средний результат теста после работы с новой библиотекой</text>
-<text x="28" y="121" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Работали с ИИ</text>
-<rect x="268" y="103" width="216" height="24" rx="4" fill="#3D8BFF"/>
-<text x="496" y="123" font-size="20" fill="#F4F1FF" font-weight="800" text-anchor="start">50%</text>
-<text x="28" y="167" font-size="17" fill="#F4F1FF" font-weight="400" text-anchor="start">Работали без ИИ</text>
-<rect x="268" y="149" width="289.44" height="24" rx="4" fill="#3D8BFF"/>
-<text x="569.44" y="169" font-size="20" fill="#F4F1FF" font-weight="800" text-anchor="start">67%</text>
-<line x1="268" y1="96" x2="268" y2="184" stroke="#C3B9EE" stroke-width="1"/>
-<text x="28" y="218" font-size="14" fill="#C3B9EE" font-weight="400" text-anchor="start">Источник: Anthropic, 2026. 52 взрослых программиста, одна библиотека</text>
+<rect x="0" y="0" width="800" height="232" rx="24" fill="#172554"/>
+<text x="28" y="44" font-size="25" fill="#F8FAFC" font-weight="800" text-anchor="start">С ИИ сделали, но поняли хуже</text>
+<text x="28" y="70" font-size="16" fill="#BFDBFE" font-weight="400" text-anchor="start">Средний результат теста после работы с новой библиотекой</text>
+<text x="28" y="121" font-size="17" fill="#F8FAFC" font-weight="400" text-anchor="start">Работали с ИИ</text>
+<rect x="268" y="103" width="216" height="24" rx="4" fill="#3B82F6"/>
+<text x="496" y="123" font-size="20" fill="#F8FAFC" font-weight="800" text-anchor="start">50%</text>
+<text x="28" y="167" font-size="17" fill="#F8FAFC" font-weight="400" text-anchor="start">Работали без ИИ</text>
+<rect x="268" y="149" width="289.44" height="24" rx="4" fill="#3B82F6"/>
+<text x="569.44" y="169" font-size="20" fill="#F8FAFC" font-weight="800" text-anchor="start">67%</text>
+<line x1="268" y1="96" x2="268" y2="184" stroke="#BFDBFE" stroke-width="1"/>
+<text x="28" y="218" font-size="14" fill="#BFDBFE" font-weight="400" text-anchor="start">Источник: Anthropic, 2026. 52 взрослых программиста, одна библиотека</text>
 </svg>
