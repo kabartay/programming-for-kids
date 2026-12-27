@@ -420,7 +420,7 @@ flowchart BT
 | Безопасность | Как защитить секрет? |
 | Удобство | Как сделать программу понятной людям? |
 
-Каждый из них можно [попробовать на странице](https://www.organokov.com/blog/programming-for-kids-reference#cs).
+Каждый из них можно [попробовать на странице](https://www.organokov.com/blog/programming-for-kids#cs).
 
 </details>
 
