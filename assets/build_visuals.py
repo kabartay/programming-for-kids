@@ -170,6 +170,43 @@ def bars(name, title, subtitle, rows, maximum, source):
     save(name, height, title + ". " + "; ".join(f"{a}: {c}" for a, _, c, _ in rows), parts)
 
 
+def flow(name, title, boxes, labels=(), back="", back_to=0):
+    """Ряд блоков со стрелками. labels — подписи над стрелками, back — подпись обратной стрелки."""
+    gap = 78 if labels else 26
+    box = (WIDTH - 56 - gap * (len(boxes) - 1)) / len(boxes)
+    top, box_h = 74, 92
+    height = top + box_h + (64 if back else 28)
+    colors = [YELLOW, "#A6C947", GREEN, "#45B0B0", BLUE, "#B18CFF"]
+    parts = [text(28, 44, title, 24, INK, 800)]
+    for i, (one, two) in enumerate(boxes):
+        x, middle = 28 + i * (box + gap), top + box_h / 2
+        parts += [
+            rect(x, top, box, box_h, PANEL, 12),
+            rect(x + 12, top + 12, 26, 5, colors[i], 2),
+            text(x + 12, top + 46, one, 17, INK, 700),
+            text(x + 12, top + 70, two, 16, MUTED),
+        ]
+        if i < len(boxes) - 1:
+            end = x + box + gap - 5
+            parts += [
+                line(x + box + 5, middle, end - 7, middle, INK, 2),
+                f'<path d="M{end:.1f} {middle} l-9 -6 v12z" fill="{INK}"/>',
+            ]
+            if labels:
+                parts.append(text(x + box + gap / 2, middle - 12, labels[i], 14, YELLOW, 700, "middle"))
+    if back:
+        start, end = 28 + (len(boxes) - 1) * (box + gap) + box / 2, 28 + back_to * (box + gap) + box / 2
+        low = top + box_h + 34
+        parts += [
+            f'<path d="M{start:.1f} {top + box_h + 5} V{low - 10} q0 10 -10 10 H{end + 10:.1f} q-10 0 -10 -10 V{top + box_h + 13}" '
+            f'fill="none" stroke="{INK}" stroke-width="2"/>',
+            f'<path d="M{end:.1f} {top + box_h + 5} l-6 9 h12z" fill="{INK}"/>',
+            rect((start + end) / 2 - len(back) * 4.6 - 10, low - 13, len(back) * 9.2 + 20, 26, BG),
+            text((start + end) / 2, low + 5, back, 15, YELLOW, 700, "middle"),
+        ]
+    save(name, height, title + ": " + ", ".join(f"{a} {b}".strip() for a, b in boxes), parts)
+
+
 if __name__ == "__main__":
     roadmap()
     calendar()
@@ -183,4 +220,20 @@ if __name__ == "__main__":
         "ai-study.svg", "С ИИ сделали, но поняли хуже", "Средний результат теста после работы с новой библиотекой",
         [("Работали с ИИ", 50, "50%", BLUE), ("Работали без ИИ", 67, "67%", BLUE)],
         100, "Источник: Anthropic, 2026. 52 взрослых программиста, одна библиотека",
+    )
+    flow(
+        "debugging.svg", "Программа не работает? Иди по порядку",
+        [("Прочитай", "ошибку"), ("Проверь", "print()"), ("Сократи", "код"),
+         ("Объясни", "утёнку"), ("Поищи", "ошибку"), ("Спроси", "человека")],
+    )
+    flow(
+        "git.svg", "Как код попадает на GitHub",
+        [("Файлы", "твоя папка"), ("Отобрано", "для версии"), ("История", "всех версий"), ("GitHub", "в интернете")],
+        labels=["add", "commit", "push"], back="git pull",
+    )
+    flow(
+        "agent.svg", "Как работать с ИИ-агентом",
+        [("Коммит", "сохранись"), ("Задача", "опиши точно"), ("План", "прочитай"),
+         ("Изменение", "одно за раз"), ("Проверка", "запусти")],
+        back="не понял или сломалось — уточни задачу", back_to=1,
     )

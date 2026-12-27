@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 230" width="800" height="230" role="img" aria-label="Как работать с ИИ-агентом: Коммит сохранись, Задача опиши точно, План прочитай, Изменение одно за раз, Проверка запусти" font-family="-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<rect x="0" y="0" width="800" height="230" rx="24" fill="#221657"/>
+<text x="28" y="44" font-size="24" fill="#F4F1FF" font-weight="800" text-anchor="start">Как работать с ИИ-агентом</text>
+<rect x="28" y="74" width="128" height="92" rx="12" fill="#2E2070"/>
+<rect x="40" y="86" width="26" height="5" rx="2" fill="#FFBF1F"/>
+<text x="40" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Коммит</text>
+<text x="40" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">сохранись</text>
+<line x1="161" y1="120" x2="170" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M177.0 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<rect x="182" y="74" width="128" height="92" rx="12" fill="#2E2070"/>
+<rect x="194" y="86" width="26" height="5" rx="2" fill="#A6C947"/>
+<text x="194" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Задача</text>
+<text x="194" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">опиши точно</text>
+<line x1="315" y1="120" x2="324" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M331.0 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<rect x="336" y="74" width="128" height="92" rx="12" fill="#2E2070"/>
+<rect x="348" y="86" width="26" height="5" rx="2" fill="#4CC36B"/>
+<text x="348" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">План</text>
+<text x="348" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">прочитай</text>
+<line x1="469" y1="120" x2="478" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M485.0 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<rect x="490" y="74" width="128" height="92" rx="12" fill="#2E2070"/>
+<rect x="502" y="86" width="26" height="5" rx="2" fill="#45B0B0"/>
+<text x="502" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Изменение</text>
+<text x="502" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">одно за раз</text>
+<line x1="623" y1="120" x2="632" y2="120" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M639.0 120.0 l-9 -6 v12z" fill="#F4F1FF"/>
+<rect x="644" y="74" width="128" height="92" rx="12" fill="#2E2070"/>
+<rect x="656" y="86" width="26" height="5" rx="2" fill="#3D8BFF"/>
+<text x="656" y="120" font-size="17" fill="#F4F1FF" font-weight="700" text-anchor="start">Проверка</text>
+<text x="656" y="144" font-size="16" fill="#C3B9EE" font-weight="400" text-anchor="start">запусти</text>
+<path d="M708.0 171 V190 q0 10 -10 10 H256.0 q-10 0 -10 -10 V179" fill="none" stroke="#F4F1FF" stroke-width="2"/>
+<path d="M246.0 171 l-6 9 h12z" fill="#F4F1FF"/>
+<rect x="292.2" y="187" width="369.6" height="26" rx="0" fill="#221657"/>
+<text x="477" y="205" font-size="15" fill="#FFBF1F" font-weight="700" text-anchor="middle">не понял или сломалось — уточни задачу</text>
+</svg>
